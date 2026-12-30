@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="492" viewBox="0 0 1080 492" role="img" aria-labelledby="title desc">
+  <title id="title">Godot Frame Gutters</title>
+  <desc id="desc">Three 12 by 12 robot tiles drawn edge to edge and then with repeated pixels around each frame. The animation still uses the same five frames across two timelines.</desc>
+  <defs>
+    <pattern id="pixels" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#202436"/>
+      <path d="M8 0H0V8" stroke="#383e55" stroke-width="1" fill="none"/>
+    </pattern>
+    <g id="face">
+      <rect x="1" y="3" width="10" height="5"/>
+    </g>
+    <g id="eyes">
+      <path d="M3 5h2v2H3z M7 5h2v2H7z"/>
+    </g>
+    <g id="blink">
+      <path d="M3 5h2v1H3z M7 5h2v1H7z"/>
+    </g>
+    <g id="strip">
+      <rect width="12" height="12" fill="currentColor"/>
+      <rect width="12" height="2" fill="inherit"/>
+    </g>
+    <g id="block">
+      <rect x="-2" y="-2" width="16" height="16" fill="currentColor"/>
+      <rect x="-2" y="-2" width="16" height="4" fill="inherit"/>
+    </g>
+    <g id="a">
+      <use href="#face" fill="#235053"/>
+      <use href="#eyes" fill="#bcffe3"/>
+      <path d="M4 9h2v1H4z M0 10h12v2H0z" fill="#235053"/>
+    </g>
+    <g id="b">
+      <use href="#face" fill="#662c37"/>
+      <use href="#blink" fill="#ffe1a1"/>
+      <path d="M5 9h2v1H5z M0 10h12v2H0z" fill="#662c37"/>
+    </g>
+    <g id="c">
+      <use href="#face" fill="#35375b"/>
+      <use href="#eyes" fill="#edeaff"/>
+      <path d="M6 9h2v1H6z M0 10h12v2H0z" fill="#35375b"/>
+    </g>
+    <g id="boundary">
+      <rect width="96" height="96" fill="none" stroke="#161b29" stroke-width="3"/>
+      <rect width="96" height="96" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="6 6"/>
+    </g>
+  </defs>
+  <rect width="1080" height="492" rx="25" fill="#141724"/>
+  <g font-family="Consolas, monospace" font-size="17" fill="#b0bbd4">
+    <text x="54" y="57" letter-spacing="2.5" fill="#66e8c6">GODOT 4   /   SPRITEFRAMES</text>
+    <text x="1026" y="57" text-anchor="end" fill="#ffd099">--level 1</text>
+    <text x="52" y="119" font-weight="bold" font-family="Segoe UI, sans-serif" font-size="48" fill="#faf9ff">Frame Gutters</text>
+    <text x="1026" y="113" text-anchor="end" font-size="18">5 frames  /  3 unique regions</text>
+    <rect x="54" y="152" width="418" height="208" rx="11" fill="url(#pixels)"/>
+    <rect x="590" y="152" width="436" height="208" rx="11" fill="url(#pixels)"/>
+    <g transform="translate(119 208) scale(8)" shape-rendering="crispEdges">
+      <use href="#strip" color="#57dab9" fill="#bcffe3"/><use href="#a"/>
+      <use x="12" href="#strip" color="#ff7745" fill="#ffe1a1"/><use x="12" href="#b"/>
+      <use x="24" href="#strip" color="#8981eb" fill="#edeaff"/><use x="24" href="#c"/>
+    </g>
+    <path d="M504 256h54m-18-18 18 18-18 18" stroke="#66e8c6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(632 208) scale(8)" shape-rendering="crispEdges">
+      <use href="#block" color="#57dab9" fill="#bcffe3"/><rect x="-2" y="10" width="16" height="4" fill="#235053"/><use href="#a"/>
+      <use x="16" href="#block" color="#ff7745" fill="#ffe1a1"/><rect x="14" y="10" width="16" height="4" fill="#662c37"/><use x="16" href="#b"/>
+      <use x="32" href="#block" color="#8981eb" fill="#edeaff"/><rect x="30" y="10" width="16" height="4" fill="#35375b"/><use x="32" href="#c"/>
+    </g>
+    <use href="#boundary" x="632" y="208"/><use href="#boundary" x="760" y="208"/><use href="#boundary" x="888" y="208"/>
+    <g text-anchor="middle">
+      <text x="263" y="402" font-weight="bold" fill="#faf9ff" font-size="21">36 × 12   /   Source</text>
+      <text x="808" y="402" font-weight="bold" fill="#faf9ff" font-size="21">48 × 16   /   Baked</text>
+      <text x="263" y="439">Tiles touch at both seams</text>
+      <text x="808" y="439">2 px outside each dashed frame</text>
+    </g>
+  </g>
+</svg>

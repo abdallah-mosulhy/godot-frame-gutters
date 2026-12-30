@@ -1,0 +1,7 @@
+.godot/
+*.uid
+*.import
+*.res
+demo_source.tres
+sample_sheet.png
+padded_sheet.png

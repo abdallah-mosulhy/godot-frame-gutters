@@ -1,10 +1,19 @@
-# Godot Frame Gutters
+# Godot Frame Gutters · Godot 4 sprite atlas padding
 
 Repack an existing **Godot 4 SpriteFrames** resource with extruded edges. Keep the animations, frame timing, atlas margins and blank slots you already set up. Get a separate `.res` ready to drop on an `AnimatedSprite2D`.
 
+[**Try the browser example ↗**](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#godot-frame-gutters) · [Downloads](https://github.com/abdallah-mosulhy/godot-frame-gutters/releases/latest) · No sign-in
+
 [Download frame_gutters.gd](https://github.com/abdallah-mosulhy/godot-frame-gutters/releases/latest/download/frame_gutters.gd) · [العربية](README_AR.md) · [MIT](LICENSE)
 
+[![16 × 16 frame → Extrude 2 px per edge → 20 × 20 footprint](walkthrough.gif)](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#godot-frame-gutters)
+
+<details>
+<summary>View the original still image</summary>
+
 ![Three tightly packed robot tiles before and after extending their edges by two pixels](preview.svg)
+
+</details>
 
 When the camera zooms out, linear filtering and mipmaps can pick up pixels from adjacent frames. Each tile here gets copies of its own edges, including the corners. The dashed lines mark the rectangles used by your animations.
 
@@ -78,3 +87,8 @@ func padded_copy(source: SpriteFrames) -> SpriteFrames:
 - Tested headlessly with Godot 4.5.1 and 4.8. The suite covers timing, blank frames, shared regions, margin and clip flags, 72 seeded pixel comparisons, mip footprints, saving and reloading, size limits and overwrite refusal. Validate in your renderer before shipping.
 
 See [SpriteFrames](https://docs.godotengine.org/en/stable/classes/class_spriteframes.html) and the [Godot padding proposal](https://github.com/godotengine/godot-proposals/issues/7139) for background.
+
+## Related tools
+
+- [Stride Ticks](https://github.com/abdallah-mosulhy/stride-ticks) — Reduce foot sliding while preserving the length of a walk cycle.
+- [Screenshot Lanes](https://github.com/abdallah-mosulhy/screenshot-lanes) — Find the tiny visual change hidden by a large layout shift.
